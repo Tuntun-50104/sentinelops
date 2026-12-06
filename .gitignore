@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Database
+*.db
+*.sqlite3
+
+# Runtime logs
+*.log
+data/logs/nginx/*
+
+# Generated reports
+reports/generated/
+
+# Private screenshots
+screenshots/private/
+
+# OS
+.DS_Store
+Thumbs.db
