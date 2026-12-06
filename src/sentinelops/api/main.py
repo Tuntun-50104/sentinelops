@@ -14,12 +14,3 @@ def health_check():
         "service": "sentinelops-api",
         "version": "0.1.0",
     }
-
-
-@app.get("/health", tags=["health"])
-def health_check():
-    return {
-        "status": "ok",
-        "service": "sentinelops-api",
-        "version": "0.1.0",
-    }

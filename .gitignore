@@ -29,3 +29,19 @@ screenshots/private/
 # OS
 .DS_Store
 Thumbs.db
+
+# Python packaging artifacts
+*.egg-info/
+build/
+dist/
+
+# Additional tooling caches
+.mypy_cache/
+.tox/
+.nox/
+.coverage.*
+
+# Environment variants
+.env.*
+!.env.example
+/reports/quality/
